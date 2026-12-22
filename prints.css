@@ -1,0 +1,90 @@
+.ill{display:block;overflow:visible}
+.ill [class*="a-"],.ill .petal,.ill .a-rings>*,.ill .a-wave>*,.ill .a-spark>*,.ill .a-breath>*{transform-box:fill-box;transform-origin:center}
+.ill .n{fill:none}
+.ill .s{stroke:var(--ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ill .s1{stroke:var(--ink);stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.ill .s3{stroke:var(--ink);stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.ill .sr{stroke:var(--river);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ill .sn{stroke:var(--nghe);stroke-width:1.5;stroke-linecap:round}
+.ill .sp{stroke:var(--sheet);stroke-width:1.1;stroke-linecap:round}
+.ill .ink{fill:var(--ink)} .ill .ink2{fill:var(--ink-2)} .ill .son{fill:var(--son)} .ill .riv{fill:var(--river)} .ill .riv2{fill:var(--river-2)}
+.ill .nghe{fill:var(--nghe)} .ill .pap{fill:var(--sheet)} .ill .pap2{fill:var(--paper-2)} .ill .pap3{fill:var(--paper-3)} .ill .mist{fill:var(--mist)}
+.ill .h{fill:url(#hatch)} .ill .hs{fill:url(#hatchSon)} .ill .hr{fill:url(#hatchRiver)} .ill .dot{fill:url(#stipple)}
+.ill .lbl{font-family:var(--f-ui);font-size:7.4px;font-weight:500;letter-spacing:.06em;fill:var(--ink-2);text-anchor:middle;opacity:0;transition:opacity .6s}
+.ra-plate .ill .lbl{opacity:1}
+
+/* 1 · nguồn */
+.ill .a-rings>*{transition:opacity .5s}
+.ill.on .a-rings>*{animation:ripple 2.8s ease-out infinite;animation-delay:calc(.9s + var(--i)*.2s)}
+@keyframes ripple{0%{transform:scale(.3);opacity:0}20%{opacity:1}100%{transform:scale(1.16);opacity:0}}
+.ill.on .a-drop{animation:drop 2.8s ease-in infinite}
+@keyframes drop{0%{transform:translateY(-16px);opacity:0}10%{opacity:1}34%{transform:translateY(54px);opacity:1}38%,100%{transform:translateY(58px);opacity:0}}
+/* 2 · đèn */
+.ill .a-glow{opacity:.55;transition:opacity .9s,transform 1.2s var(--ease)}
+.ill.on .a-glow{opacity:1;transform:scale(1.18)}
+.ill .a-rays{opacity:.3;transition:opacity .9s,transform 1.4s var(--ease)}
+.ill.on .a-rays{opacity:1;transform:scale(1.07) rotate(8deg)}
+.ill .a-flame{transform-origin:50% 100%}
+.ill.on .a-flame{animation:flicker 1.5s ease-in-out infinite}
+@keyframes flicker{0%,100%{transform:scale(1,1)}30%{transform:scale(.92,1.18) rotate(-3deg)}60%{transform:scale(1.05,.95) rotate(2deg)}}
+/* 3 · hoa sáu cánh */
+.ill .petal{transition:transform 1s var(--ease)}
+.ill.on .petal{transform:translateY(-8px)}
+.ill .a-spin{transition:transform 1.8s var(--ease)}
+.ill.on .a-spin{transform:rotate(30deg)}
+.ill .a-dial{transition:transform 2.4s var(--ease)}
+.ill.on .a-dial{transform:rotate(-20deg)}
+/* 4 · ôm */
+.ill .a-anger{transition:opacity .7s,transform 1s var(--ease)}
+.ill.on .a-anger{opacity:0;transform:scale(.45) rotate(45deg)}
+.ill .a-calm{opacity:0;transform:scale(.5);transition:opacity .9s .25s,transform 1.1s .25s var(--ease)}
+.ill.on .a-calm{opacity:1;transform:none}
+.ill .a-halo{opacity:.35;transition:opacity 1s,transform 1.4s var(--ease)}
+.ill.on .a-halo{opacity:1;transform:scale(1.22)}
+.ill .a-armL,.ill .a-armR{transition:transform 1.1s var(--ease)}
+.ill.on .a-armL{transform:translateX(6px)}
+.ill.on .a-armR{transform:translateX(-6px)}
+.ill.on .a-breath>*{animation:rise 3s ease-in-out infinite;animation-delay:calc(var(--i)*.35s)}
+@keyframes rise{0%{transform:translateY(8px);opacity:0}40%{opacity:.9}100%{transform:translateY(-10px);opacity:0}}
+/* 5 · mắt */
+.ill .a-sun{transition:transform 1.4s var(--ease)}
+.ill.on .a-sun{transform:translateY(-15px)}
+.ill .a-halo2{opacity:0;transition:opacity .8s,transform 2.4s var(--ease)}
+.ill.on .a-halo2{opacity:1;transform:rotate(60deg)}
+.ill .a-lid{transition:transform .9s var(--ease)}
+.ill.on .a-lid{transform:scaleY(1.06)}
+/* 6 · vỏ ốc */
+.ill.on .a-wave>*{animation:wave 2.4s ease-in-out infinite;animation-delay:calc(var(--i)*.3s)}
+@keyframes wave{0%{transform:translateX(-12px);opacity:0}40%{opacity:1}100%{transform:translateX(16px);opacity:0}}
+.ill .a-spiral{transition:transform 1.6s var(--ease)}
+.ill.on .a-spiral{transform:rotate(-16deg)}
+/* 7 · hoa đăng */
+.ill.on .a-bob{animation:bob 2.6s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.9s)}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+.ill .a-spark>*{opacity:.5}
+.ill.on .a-spark>*{animation:spark 3.2s ease-out infinite;animation-delay:calc(var(--i)*.45s)}
+@keyframes spark{0%{transform:translateY(10px);opacity:0}30%{opacity:1}100%{transform:translateY(-26px);opacity:0}}
+/* 8 · sen */
+.ill .a-pl{transform-box:view-box;transform-origin:100px 134px;transition:transform 1.2s var(--ease)}
+.ill.on .a-oL{transform:rotate(-14deg)}
+.ill.on .a-oR{transform:rotate(14deg)}
+.ill.on .a-iL{transform:rotate(-6deg)}
+.ill.on .a-iR{transform:rotate(6deg)}
+.ill .a-pod{transition:transform 1s var(--ease)}
+.ill.on .a-pod{transform:translateY(-5px) scale(1.08)}
+/* 9 · mây trong giấy */
+.ill .a-cloud{transition:transform 2.2s var(--ease)}
+.ill.on .a-cloud{transform:translateX(10px)}
+.ill .a-rain path{stroke-dasharray:5 5}
+.ill.on .a-rain path{animation:rain .7s linear infinite}
+@keyframes rain{to{stroke-dashoffset:-10}}
+.ill .a-tree{transform-origin:50% 100%;transition:transform 1.6s var(--ease)}
+.ill.on .a-tree{transform:scale(1.1)}
+.ill .a-trail{stroke-dasharray:2 4;transition:opacity 1s}
+/* 10 · sông */
+.ill .a-flow path{stroke-dasharray:46 3 2 3;stroke-dashoffset:var(--o,0)}
+.ill.on .a-flow path{animation:flow 1.8s linear infinite}
+@keyframes flow{from{stroke-dashoffset:var(--o,0)}to{stroke-dashoffset:calc(var(--o,0) - 54)}}
+.ill .a-leaf{transition:transform 5s cubic-bezier(.3,.1,.3,1)}
+.ill.on .a-leaf{transform:translate(118px,10px) rotate(70deg)}
+
