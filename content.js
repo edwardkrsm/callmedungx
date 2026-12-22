@@ -165,7 +165,7 @@ window.SONG = {
      },
      {
       "h": "Thiền và chánh niệm",
-      "p": "Chánh niệm là biết rõ điều gì đang có mặt trong cơ thể và cảm xúc của mình ngay lúc này. Thiền là công cụ để tập việc đó. Không cần tính ngồi được bao lâu, quan trọng là bên trong mình thay đổi ra sao."
+      "p": "Chánh niệm là biết rõ điều gì đang có mặt trong cơ thể và cảm xúc của mình ngay lúc này. Thiền là công cụ để tập việc đó. Ngồi được bao lâu không quan trọng bằng bên trong mình thay đổi ra sao."
      }
     ]
    },
@@ -324,7 +324,7 @@ window.SONG = {
    "keys": "thấu cảm và thông cảm, hiệu ứng hào quang và hiệu ứng sừng, tảng băng",
    "lesson": {
     "keys": "thấu cảm và thông cảm, hiệu ứng hào quang và hiệu ứng sừng, tảng băng",
-    "lead": "Nhiều khi mình không nhìn thấy chính người đó, mà chỉ thấy những gì mình đã tin về họ.",
+    "lead": "Nhiều khi mình nhìn một người qua những gì mình đã tin sẵn về họ.",
     "blocks": [
      {
       "h": "Thấu cảm khác thông cảm",
@@ -575,7 +575,7 @@ window.SONG = {
    "keys": "Từ, Bi, Hỷ, Xả, ba bước hiểu bằng trí, cảm bằng tim và hành động",
    "lesson": {
     "keys": "Từ, Bi, Hỷ, Xả, ba bước hiểu bằng trí, cảm bằng tim và hành động",
-    "lead": "Trái tim không mở ra vì bị ép buộc hay phán xét. Nó mở khi thấy an toàn, được tôn trọng và thấu hiểu.",
+    "lead": "Trái tim chỉ mở ra khi thấy an toàn, được tôn trọng và thấu hiểu.",
     "blocks": [
      {
       "h": "Bốn yếu tố của tình thương đích thực",
@@ -631,7 +631,7 @@ window.SONG = {
    "keys": "tương tức, câu chuyện dòng sông và đám mây, kết nối mà vẫn độc lập",
    "lesson": {
     "keys": "tương tức, câu chuyện dòng sông và đám mây, kết nối mà vẫn độc lập",
-    "lead": "Không ai tồn tại một mình. Trong mỗi người đều có dấu ấn của rất nhiều người khác.",
+    "lead": "Trong mỗi người đều có dấu ấn của gia đình, bạn bè và cả những người lạ.",
     "blocks": [
      {
       "h": "Dòng sông và đám mây",
@@ -660,7 +660,7 @@ window.SONG = {
      },
      {
       "h": "Hai cái cây đứng cạnh nhau",
-      "p": "Kết nối không có nghĩa là hòa tan vào nhau. Tình yêu là sự kết nối của hai người độc lập, như hai cái cây khỏe mạnh đứng cạnh nhau và cùng vươn về phía có nắng."
+      "p": "Hai người gắn bó mà vẫn độc lập, giống hai cái cây khỏe mạnh đứng cạnh nhau và cùng vươn về phía có nắng."
      }
     ]
    },
@@ -1336,7 +1336,7 @@ window.SONG = {
      "cap": "Ảnh chụp cùng bàn cờ."
     }
    ],
-   "text": "Nhóm em làm *Hệ Mặt Trời Cảm Xúc* dựa trên luật của Cờ tỷ phú, vì trò này hầu như ai cũng biết chơi. Trên bàn có 15 hành tinh cảm xúc, 150 câu hỏi và 10 thử thách Hố Đen. Người chơi dùng sao năng lượng thay cho tiền, còn các thẻ Cơ hội và Thử thách gợi để mỗi người kể chuyện của mình.\n\nChủ đề của trò chơi là do em gợi ý, từ một chuyện rất quen: điều mình nói ra thường khác với điều mình đang cảm thấy. \"Ừ, tùy bạn.\" \"Mình ổn.\" Hôm thuyết trình em phụ trách phần *Nhìn lại hành trình*, và hai câu đó nằm ngay trên slide phía sau em. Em nhớ lại bài mình viết ở Tuần 3: em cũng hay vội tự nhủ \"ổn rồi\" cho xong chuyện.\n\nKhó nhất là vừa đưa được kiến thức vào, vừa giữ cho trò chơi vẫn vui. Câu hỏi về cảm xúc không có đáp án đúng sai. Hỏi thẳng quá thì giống kiểm tra, hỏi chung chung quá thì ai cũng trả lời qua loa. Đến lúc cả nhóm ngồi chơi thử, tụi em mới thấy có những chỗ nghe hợp lý mà chơi thì vướng, nên lại sửa tiếp. Trên slide, nhóm viết rằng điều quý nhất là quá trình cùng chơi thử và lắng nghe nhau. Em thấy đúng thật. Đầu kỳ em gõ \"sợ con người\" lên Padlet và chưa thân với ba bạn trong nhóm. Đến cuối kỳ, tụi em đã ngồi quanh một bàn cờ để hỏi nhau về cảm xúc.\n\nHôm đó em nói còn vụng, nhưng cô và cả nhóm cùng cười nên em thấy thoải mái hẳn. Em ghi lại trong nhật ký biết ơn hôm 1/12: \"Có lẽ việc thuyết trình không đáng sợ đến thế.\"\n\nBàn cờ và slide đẹp như vậy phần lớn là nhờ Trịnh Khánh Linh."
+   "text": "Nhóm em làm *Hệ Mặt Trời Cảm Xúc* dựa trên luật của Cờ tỷ phú, vì trò này hầu như ai cũng biết chơi. Trên bàn có 15 hành tinh cảm xúc, 150 câu hỏi và 10 thử thách Hố Đen. Người chơi dùng sao năng lượng thay cho tiền, còn các thẻ Cơ hội và Thử thách gợi để mỗi người kể chuyện của mình.\n\nChủ đề của trò chơi là do em gợi ý, từ một chuyện rất quen: điều mình nói ra thường khác với điều mình đang cảm thấy. \"Ừ, tùy bạn.\" \"Mình ổn.\" Hôm thuyết trình em phụ trách phần *Nhìn lại hành trình*, và hai câu đó nằm ngay trên slide phía sau em. Em nhớ lại bài mình viết ở Tuần 3: em cũng hay vội tự nhủ \"ổn rồi\" cho xong chuyện.\n\nKhó nhất là vừa đưa được kiến thức vào, vừa giữ cho trò chơi vẫn vui. Câu hỏi về cảm xúc không có đáp án đúng sai. Hỏi thẳng quá thì giống kiểm tra, hỏi chung chung quá thì ai cũng trả lời qua loa. Đến lúc cả nhóm ngồi chơi thử, tụi em mới thấy có những chỗ nghe hợp lý mà chơi thì vướng, nên lại sửa tiếp. Trên slide, nhóm viết rằng điều quý nhất là quá trình cùng chơi thử và lắng nghe nhau. Em cũng thấy vậy, vì đầu kỳ em với ba bạn trong nhóm còn chưa thân, mà cuối kỳ đã ngồi quanh một bàn cờ hỏi nhau về cảm xúc.\n\nHôm đó em nói còn vụng, nhưng cô và cả nhóm cùng cười nên em thấy thoải mái hẳn. Em ghi lại trong nhật ký biết ơn hôm 1/12: \"Có lẽ việc thuyết trình không đáng sợ đến thế.\"\n\nBàn cờ và slide đẹp như vậy phần lớn là nhờ Trịnh Khánh Linh."
   },
   {
    "id": 2,
@@ -1354,7 +1354,7 @@ window.SONG = {
      "cap": "Lời chào của Feeloria trên Google Form."
     }
    ],
-   "text": "Tên đầy đủ của dự án là *Phía sau nụ cười, khi mạnh mẽ không còn là lựa chọn*. Nhóm 2 làm Feeloria bằng Google Form. Người viết được tự chọn cách chia sẻ, không bắt buộc kể hết, cũng không cần viết hay. Cuối lời chào có một dòng in đậm: \"Bạn không cần phải ổn mới có thể chia sẻ.\"\n\nEm thích nhất dòng đó. Em vốn quen làm ngược lại, buồn hay tủi thân cũng cố giữ vẻ mặt bình thản. Một cái form thì rất đơn giản, nhưng với người ngại để lộ điểm yếu như em, gõ vài dòng vào ô trống dễ hơn nhiều so với nói trước mặt ai đó. Tuần 8 cô có nói trái tim chỉ mở ra khi thấy an toàn. Em nghĩ Nhóm 2 đã tạo được cảm giác đó."
+   "text": "Tên đầy đủ của dự án là *Phía sau nụ cười, khi mạnh mẽ không còn là lựa chọn*. Nhóm 2 làm Feeloria bằng Google Form. Người viết được tự chọn cách chia sẻ, không bắt buộc kể hết, cũng không cần viết hay. Cuối lời chào có một dòng in đậm: \"Bạn không cần phải ổn mới có thể chia sẻ.\"\n\nEm vốn quen làm ngược lại, buồn hay tủi thân cũng cố giữ vẻ mặt bình thản, nên em thích nhất dòng đó. Người ngại để lộ điểm yếu như em thấy gõ vài dòng vào ô trống dễ hơn nhiều so với nói trước mặt ai đó. Tuần 8 cô có nói trái tim chỉ mở ra khi thấy an toàn, và cái form này cho em cảm giác khá an toàn."
   },
   {
    "id": 3,
@@ -1372,7 +1372,7 @@ window.SONG = {
      "cap": "Trang chính của Khu Vườn Cảm Xúc."
     }
    ],
-   "text": "Mở trang web ra là thấy một khu vườn với ba luống đất trống. Mỗi ngày người dùng check-in cảm xúc và trồng thêm một cây ứng với cảm xúc hôm đó, đến ngày 30 thì cả vườn nở hoa. Người dùng còn chọn được thời tiết cho khu vườn, như nắng ấm, mưa rào hay sương sớm. Nhóm nói rõ là không chia cảm xúc thành tốt và xấu.\n\nHồi làm \"Bản tin Khí tượng Tâm hồn\" cho *Inside Out*, nhóm em cũng dùng thời tiết để nói về tâm trạng. Nhóm 3 phát triển ý này xa hơn, thành một việc làm hằng ngày trong suốt một tháng. Quy trình Stop, Breathe, Notice, Reflect, Respond trên trang rất giống bài Tuần 4: dừng lại, hít thở, để ý xem mình đang cảm thấy gì, nghĩ một chút rồi mới phản hồi. Với em, khó nhất vẫn là bước dừng lại."
+   "text": "Mở trang web ra là thấy một khu vườn với ba luống đất trống. Mỗi ngày người dùng check-in cảm xúc và trồng thêm một cây ứng với cảm xúc hôm đó, đến ngày 30 thì cả vườn nở hoa. Người dùng còn chọn được thời tiết cho khu vườn, như nắng ấm, mưa rào hay sương sớm. Nhóm nói rõ là không chia cảm xúc thành tốt và xấu.\n\nHồi làm \"Bản tin Khí tượng Tâm hồn\" cho *Inside Out*, nhóm em cũng dùng thời tiết để nói về tâm trạng. Nhóm 3 phát triển ý này xa hơn, thành một việc làm hằng ngày trong suốt một tháng. Quy trình Stop, Breathe, Notice, Reflect, Respond trên trang rất giống bài Tuần 4: dừng lại, hít thở, để ý xem mình đang cảm thấy gì, nghĩ một chút rồi mới phản hồi. Em hay trượt ngay từ bước đầu."
   },
   {
    "id": 4,
@@ -1390,7 +1390,7 @@ window.SONG = {
      "cap": "Trang mở đầu của The Inner Mirror."
     }
    ],
-   "text": "*The Inner Mirror* lấy cảm hứng từ bài Tarot nhưng không phải để bói. Hai người ngồi với nhau, nhìn hình trên lá bài và trả lời câu hỏi gợi ý để trò chuyện. Nhóm không đưa ra lời khuyên có sẵn, không nói ai đúng ai sai, và rất chú ý đến sự riêng tư.\n\nTrang web mở bằng câu \"Đôi khi, ta cần nhìn mình qua ánh mắt của một người khác.\" Em thì hay nhìn nét mặt người khác để đoán xem họ nghĩ gì về mình, rồi tự lo. Với bộ bài này, hai người có thể hỏi thẳng nhau, không cần đoán nữa. Hồi em khó khăn nhất, có một người bạn nhắc em rằng em đã nhận lỗi và đã sửa. Nhờ vậy em nhìn bản thân bớt tệ hơn. Vì thế em tin cách này có tác dụng."
+   "text": "*The Inner Mirror* lấy cảm hứng từ bài Tarot nhưng không phải để bói. Hai người ngồi với nhau, nhìn hình trên lá bài và trả lời câu hỏi gợi ý để trò chuyện. Nhóm không đưa ra lời khuyên có sẵn, không nói ai đúng ai sai, và rất chú ý đến sự riêng tư.\n\nTrang web mở bằng câu \"Đôi khi, ta cần nhìn mình qua ánh mắt của một người khác.\" Em thì hay nhìn nét mặt người khác để đoán xem họ nghĩ gì về mình, rồi tự lo. Với bộ bài này thì hai người hỏi thẳng nhau luôn, khỏi phải đoán. Hồi em khó khăn nhất, có một người bạn nhắc em rằng em đã nhận lỗi và đã sửa. Nhờ câu đó em nhìn bản thân bớt tệ hơn."
   },
   {
    "id": 5,
@@ -1416,7 +1416,7 @@ window.SONG = {
      "cap": "Bản đồ năm ngày và luật \"3 KHÔNG\"."
     }
    ],
-   "text": "U-LISten ghép chữ ULIS với Listen, còn SOULSPACE là cuốn sổ tay năm ngày làm riêng cho sinh viên trường mình. Mỗi ngày chỉ mất 5 đến 10 phút. Sổ có nguyên tắc \"3 KHÔNG\": không tốn thời gian, không phán xét, không áp lực hoàn hảo. Bỏ lỡ một ngày cũng không sao, mở ra làm tiếp là được.\n\nEm thích nhất điều thứ ba. Em hay làm việc theo hứng nên rất ngại những thử thách bắt buộc phải đủ ngày. Ngày 3 trong sổ nói về việc gác lại những nỗi lo ngoài tầm kiểm soát, giống bài hai vòng tròn kiểm soát ở Tuần 10. Lời ngỏ có tả cảnh cuối kỳ ăn vội mà mắt vẫn dán vào màn hình. Đọc đến đó em thấy rất quen."
+   "text": "U-LISten ghép chữ ULIS với Listen, còn SOULSPACE là cuốn sổ tay năm ngày làm riêng cho sinh viên trường mình. Mỗi ngày chỉ mất 5 đến 10 phút. Sổ có nguyên tắc \"3 KHÔNG\": không tốn thời gian, không phán xét, không áp lực hoàn hảo. Bỏ lỡ một ngày cũng không sao, mở ra làm tiếp là được.\n\nEm hay làm việc theo hứng, gặp thử thách nào bắt phải đủ ngày là ngại ngay, nên \"không áp lực hoàn hảo\" rất hợp với em. Ngày 3 trong sổ nói về việc gác lại những nỗi lo ngoài tầm kiểm soát, giống bài hai vòng tròn kiểm soát ở Tuần 10. Lời ngỏ có tả cảnh cuối kỳ ăn vội mà mắt vẫn dán vào màn hình. Đọc đến đó em thấy rất quen."
   },
   {
    "id": 6,
@@ -1442,7 +1442,7 @@ window.SONG = {
      "cap": "Mặt sau thẻ số 08."
     }
    ],
-   "text": "Nhóm 6 mượn tên một bộ phim Hàn Quốc và coi tình yêu thương trong gia đình như một ngôn ngữ cần được phiên dịch. Bộ thẻ của nhóm có hai mặt. Mặt trước thẻ số 08 là câu con cái nghe được: \"Hồi xưa bố mẹ còn khổ hơn con nhiều, than vãn gì!\" Lật ra sau là điều câu đó có thể muốn nói: bố mẹ mong con biết trân trọng những gì đang có, và cũng ngầm muốn con hiểu bố mẹ đã vất vả thế nào.\n\nNhà em chắc cũng cần một bộ thẻ như vậy. Tuần 9 em viết rằng em giống bố mẹ ở chỗ ngại nói lời tình cảm và hễ mệt là dễ cáu. Vì vậy cả nhà cũng hay hiểu nhầm ý nhau. Lần tới, khi nghe một câu khó chịu ở nhà, em muốn thử nghĩ xem \"mặt sau\" của câu đó là gì rồi mới trả lời. Theo em, đây là sản phẩm dễ áp dụng ở nhà nhất, vì chỉ cần một tấm thẻ và hai người chịu ngồi lại với nhau."
+   "text": "Nhóm 6 mượn tên một bộ phim Hàn Quốc và coi tình yêu thương trong gia đình như một ngôn ngữ cần được phiên dịch. Bộ thẻ của nhóm có hai mặt. Mặt trước thẻ số 08 là câu con cái nghe được: \"Hồi xưa bố mẹ còn khổ hơn con nhiều, than vãn gì!\" Lật ra sau là điều câu đó có thể muốn nói: bố mẹ mong con biết trân trọng những gì đang có, và cũng ngầm muốn con hiểu bố mẹ đã vất vả thế nào.\n\nNhà em chắc cũng cần một bộ thẻ như vậy. Tuần 9 em viết rằng em giống bố mẹ ở chỗ ngại nói lời tình cảm và hễ mệt là dễ cáu. Cả nhà hay hiểu nhầm ý nhau cũng vì thế. Lần tới, khi nghe một câu khó chịu ở nhà, em muốn thử nghĩ xem \"mặt sau\" của câu đó là gì rồi mới trả lời. Trong mười một sản phẩm, em thấy bộ thẻ này dễ mang về nhà dùng nhất."
   },
   {
    "id": 7,
@@ -1486,7 +1486,7 @@ window.SONG = {
      "cap": "Trang Thử thách 30 ngày."
     }
    ],
-   "text": "Cuốn sổ của Nhóm 8 có bìa hồng tím, chạm vào là mở, bên trong lật trang và dán ảnh được như sổ giấy. Sổ có thêm ba mục là Hũ động viên, Thư gửi tương lai và Thử thách 30 ngày. Môn mình cũng có nhật ký biết ơn 30 ngày, nên nhìn trang 30 ô trống em thấy quen ngay.\n\nEm thích nhất Hũ động viên. Tuần 1 ngồi trước Padlet, em không nghĩ ra nổi một điểm mạnh nào của mình. Nếu ngày thường em ghi lại vài lời tử tế rồi cất vào hũ, chắc những hôm như vậy sẽ có cái để mở ra đọc. Nhóm gọi đó là \"Liều nhỏ cho ngày khó\", em thấy rất hợp."
+   "text": "Cuốn sổ của Nhóm 8 có bìa hồng tím, chạm vào là mở, bên trong lật trang và dán ảnh được như sổ giấy. Sổ có thêm ba mục là Hũ động viên, Thư gửi tương lai và Thử thách 30 ngày. Môn mình cũng có nhật ký biết ơn 30 ngày, nên nhìn trang 30 ô trống em thấy quen ngay.\n\nTuần 1 ngồi trước Padlet, em không nghĩ ra nổi một điểm mạnh nào của mình. Giá mà hồi đó em có một cái Hũ động viên, ngày thường ghi vài lời tử tế bỏ vào, thì những hôm như vậy đã có cái để mở ra đọc. Nhóm đặt cho hũ dòng chú thích là \"Liều nhỏ cho ngày khó\"."
   },
   {
    "id": 9,
@@ -1504,7 +1504,7 @@ window.SONG = {
      "cap": "Trang chính của The Growth Journey."
     }
    ],
-   "text": "Vừa vào trang là thấy một ô trống hỏi điều gì đang đè nặng lên mình lúc này, bên dưới là nút \"Chuyển hóa\". Nhóm 9 dùng hình ảnh chiếc bình Kintsugi, vết nứt được hàn lại bằng vàng, kèm một thử thách 21 ngày.\n\nEm thích hình ảnh chiếc bình. Tuần 2 em từng ví đời mình như dính một vết ố, còn Kintsugi thì không giấu vết nứt đi. Có một chỗ em nghĩ hơi khác với nhóm. Trang web viết \"Áp lực không đến để quật ngã bạn, nó đến để định hình phiên bản mạnh mẽ hơn của bạn\". Có những tuần lịch học và việc làm chồng lên nhau, em chỉ thấy đuối chứ chưa thấy mình mạnh mẽ hơn. Theo bài Tuần 10, lúc đó em nên xem phần nào mình quyết định được để xếp lại lịch, rồi nghỉ ngơi. Mạnh mẽ hơn hay không thì tính sau."
+   "text": "Vừa vào trang là thấy một ô trống hỏi điều gì đang đè nặng lên mình lúc này, bên dưới là nút \"Chuyển hóa\". Nhóm 9 dùng hình ảnh chiếc bình Kintsugi, vết nứt được hàn lại bằng vàng, kèm một thử thách 21 ngày.\n\nTuần 2 em từng ví đời mình như dính một vết ố, nên em để ý ngay chiếc bình không giấu vết nứt của nó đi. Chỉ có một câu trên trang em nghĩ hơi khác với nhóm: \"Áp lực không đến để quật ngã bạn, nó đến để định hình phiên bản mạnh mẽ hơn của bạn.\" Có những tuần lịch học và việc làm chồng lên nhau, em chỉ thấy đuối chứ chưa thấy mình mạnh mẽ hơn. Theo bài Tuần 10, lúc đó em nên xem phần nào mình quyết định được để xếp lại lịch, rồi nghỉ ngơi. Mạnh mẽ hơn hay không thì tính sau."
   },
   {
    "id": 10,
@@ -1548,7 +1548,7 @@ window.SONG = {
      "cap": "Ba phòng để chọn."
     }
    ],
-   "text": "Emo Puzz là viết tắt của Emotion Puzzles. Trang web được trình bày như một cuốn tạp chí với các màu đỏ trầm, hồng và kem. Trang Rooms có ba phòng: Góc tâm sự, Cộng đồng và Nhật ký của tôi.\n\nVới em, ba phòng giống như ba mức độ mở lòng, và mỗi hôm người dùng tự chọn mình muốn vào phòng nào. Chắc em sẽ ở phòng nhật ký khá lâu rồi mới dám sang phòng khác. Em thích cách chia này vì không ai bị ép phải kể chuyện của mình trước đám đông. Phần cộng đồng còn chia theo chủ đề để mọi người tìm được người có hoàn cảnh giống mình. Hồi khó khăn nhất, em chỉ có một người bạn ngồi nghe thôi mà đã đỡ ngột ngạt hẳn, nên em hiểu vì sao nhóm làm phần này."
+   "text": "Emo Puzz là viết tắt của Emotion Puzzles. Trang web được trình bày như một cuốn tạp chí với các màu đỏ trầm, hồng và kem. Trang Rooms có ba phòng: Góc tâm sự, Cộng đồng và Nhật ký của tôi.\n\nChắc em sẽ ở phòng nhật ký khá lâu rồi mới dám sang phòng khác. Chia như vậy thì không ai bị ép phải kể chuyện của mình trước đám đông, hôm nào muốn mở lòng đến đâu thì vào phòng đó. Phần cộng đồng còn chia theo chủ đề để mọi người tìm được người có hoàn cảnh giống mình. Hồi khó khăn nhất, em chỉ có một người bạn ngồi nghe thôi mà đã đỡ ngột ngạt hẳn."
   }
  ],
  "final": {
@@ -1557,7 +1557,7 @@ window.SONG = {
    {
     "id": "chu-on",
     "title": "Câu nói gặp lại ba lần",
-    "text": "Tuần 3, sau buổi học về bánh xe cảm xúc, em viết rằng mình hay vội tự nhủ \"ổn rồi\" để khỏi phải nghĩ tiếp [[w3]]. Đến Final Pitch, nhóm em dùng câu \"Mình ổn\" làm ví dụ cho khoảng cách giữa điều mọi người thể hiện ra và điều họ thật sự cảm thấy [[p1]]. Cũng trong đợt đó, Nhóm 2 viết ở cuối lời chào của Feeloria: \"Bạn không cần phải ổn mới có thể chia sẻ\" [[p2]]. Em chọn câu này để mở đầu bài tổng kết, vì nhìn lại cả kỳ, điều em học được nhiều nhất là bớt nói \"mình ổn\" những lúc mình không ổn.\n\nLúc mới vào học em khá phòng bị. Em nghĩ môn này nặng lý thuyết, dễ sáo rỗng, và EQ chỉ là khéo ăn khéo nói. Buổi đầu cô mở Padlet cho cả lớp ghi điểm mạnh, điểm yếu, em ngồi một lúc lâu rồi gõ \"sợ con người\" [[w1]]. Khi đó em vừa trải qua một chuyện khá nặng nề, nên câu ấy nửa đùa nửa thật."
+    "text": "Tuần 3, sau buổi học về bánh xe cảm xúc, em viết rằng mình hay vội tự nhủ \"ổn rồi\" để khỏi phải nghĩ tiếp [[w3]]. Đến Final Pitch, nhóm em dùng câu \"Mình ổn\" làm ví dụ cho khoảng cách giữa điều mọi người thể hiện ra và điều họ thật sự cảm thấy [[p1]]. Cũng trong đợt đó, Nhóm 2 viết ở cuối lời chào của Feeloria: \"Bạn không cần phải ổn mới có thể chia sẻ\" [[p2]]. Cả kỳ này, chắc điều em học được nhiều nhất là bớt nói \"mình ổn\" những lúc mình không ổn.\n\nLúc mới vào học em khá phòng bị. Em nghĩ môn này nặng lý thuyết, dễ sáo rỗng, và EQ chỉ là khéo ăn khéo nói. Buổi đầu cô mở Padlet cho cả lớp ghi điểm mạnh, điểm yếu, em ngồi một lúc lâu rồi gõ \"sợ con người\" [[w1]]. Khi đó em vừa trải qua một chuyện khá nặng nề, nên câu ấy nửa đùa nửa thật."
    },
    {
     "id": "goi-ten",
@@ -1567,22 +1567,22 @@ window.SONG = {
    {
     "id": "duong-vong",
     "title": "Cơn giận mang về nhà",
-    "text": "Một trong năm thành tố của Goleman là kiểm soát bản thân. Nhìn bề ngoài thì em làm khá tốt: ai làm mình bực em vẫn cười nói tử tế. Đến Tuần 4, xem video cậu bé đóng đinh lên hàng rào, em mới nhận ra không phải vậy. Em nhịn ở ngoài rồi lại mang cơn giận về nhà. Người ngoài thấy em lịch sự, còn bố mẹ thì phải chịu lúc em cáu kỉnh [[w4]].\n\nĐến Tuần 9, cô hỏi \"Em giống bố mẹ mình ở điểm nào?\". Em trả lời được ngay hai điểm: ngại nói lời tình cảm, và hễ mệt là dễ cáu [[w9]]. Hiểu ra điều đó, em bớt trách bố mẹ và cũng bớt trách mình. Phần review *Turning Red* của Nhóm 7 cũng nói về chuyện này: hóa ra con gấu của mẹ còn to hơn con gấu của con [[r7]]. Nhưng hiểu lý do thì những lỗ đinh cũng không tự lành lại. Việc em cần làm vẫn là dừng lại trước khi nổi nóng."
+    "text": "Một trong năm thành tố của Goleman là kiểm soát bản thân. Ra ngoài ai làm mình bực em vẫn cười nói tử tế, nên nhìn bề ngoài thì khoản này em làm khá tốt. Đến Tuần 4, xem video cậu bé đóng đinh lên hàng rào, em mới thấy là mình nhịn ở ngoài rồi mang cơn giận về nhà. Người ngoài thấy em lịch sự, còn bố mẹ thì phải chịu lúc em cáu kỉnh [[w4]].\n\nĐến Tuần 9, cô hỏi \"Em giống bố mẹ mình ở điểm nào?\". Em trả lời được ngay hai điểm: ngại nói lời tình cảm, và hễ mệt là dễ cáu [[w9]]. Hiểu ra điều đó, em bớt trách bố mẹ và cũng bớt trách mình, dù mấy lỗ đinh cũ vẫn ở đó. Lần sau sắp nổi nóng, em phải dừng lại sớm hơn. Phần review *Turning Red* của Nhóm 7 cũng nói về chuyện này: hóa ra con gấu của mẹ còn to hơn con gấu của con [[r7]]."
    },
    {
     "id": "nghe",
     "title": "Kẹt ở bước thứ ba",
-    "text": "Tuần 8 cô giảng về ba bước: hiểu người bằng trí, cảm người bằng tim, rồi hành động. Em hiểu lý lẽ khá nhanh, cảm nhận thì chậm hơn, và thường khựng lại ở bước hành động [[w8]]. Khi bạn kể chuyện buồn, em phân tích được ai đúng ai sai, nhưng rồi lại im lặng vì sợ nói vụng. Em biết mình lo cho bạn, còn bạn thì chỉ thấy em im lặng.\n\nEm hiểu cảm giác được lắng nghe, vì từng có một người bạn ngồi nghe em kể hết mà không cắt ngang [[w6]]. Thầy Sean trong *Good Will Hunting* cũng làm như vậy với Will: ở lại bên cạnh và không dán nhãn cậu ấy [[r6]]. Vì thế em chọn bắt đầu từ những việc vừa sức: cất điện thoại, nghe hết câu chuyện, rồi hỏi thêm một câu [[w7]]. Ôm hay nói lời ngọt ngào thì em vẫn còn ngượng, em sẽ tập dần.\n\nChuyện này cũng liên quan đến nghề của em sau này. Em học Sư phạm và đang đi dạy thêm. Tuần 5 em nhận ra mình từng nghĩ một bạn cùng lớp là \"chảnh\" chỉ vì vẻ ngoài hơi lạnh [[w5]]. Nếu em mang *hiệu ứng sừng* vào lớp học, một học sinh hay làm ồn sẽ dễ bị em coi là \"đứa trẻ hư\", giống như cậu bé Zezé trong *Cây cam ngọt của tôi* [[r11]]."
+    "text": "Tuần 8 cô giảng về ba bước: hiểu người bằng trí, cảm người bằng tim, rồi hành động. Em hiểu lý lẽ khá nhanh, cảm nhận thì chậm hơn, và thường khựng lại ở bước hành động [[w8]]. Khi bạn kể chuyện buồn, em phân tích được ai đúng ai sai, nhưng rồi lại im lặng vì sợ nói vụng. Em biết mình lo cho bạn, còn bạn thì chỉ thấy em im lặng.\n\nEm hiểu cảm giác được lắng nghe, vì từng có một người bạn ngồi nghe em kể hết mà không cắt ngang [[w6]]. Thầy Sean trong *Good Will Hunting* cũng làm như vậy với Will: ở lại bên cạnh và không dán nhãn cậu ấy [[r6]]. Em thì bắt đầu từ mấy việc vừa sức: cất điện thoại, nghe hết câu chuyện, rồi hỏi thêm một câu [[w7]]. Ôm hay nói lời ngọt ngào thì em vẫn còn ngượng, em sẽ tập dần.\n\nChuyện này cũng liên quan đến nghề của em sau này. Em học Sư phạm và đang đi dạy thêm. Tuần 5 em nhận ra mình từng nghĩ một bạn cùng lớp là \"chảnh\" chỉ vì vẻ ngoài hơi lạnh [[w5]]. Nếu em mang *hiệu ứng sừng* vào lớp học, một học sinh hay làm ồn sẽ dễ bị em coi là \"đứa trẻ hư\", giống như cậu bé Zezé trong *Cây cam ngọt của tôi* [[r11]]."
    },
    {
     "id": "biet-on-lai",
     "title": "Đọc lại ba mươi ngày biết ơn",
-    "text": "Đọc lại cuốn sổ, em thấy nhiều dòng nhất là về người khác: bác lái xe, anh shipper, bạn che ô cho em đi học, mẹ gửi đồ lên. Tuần 9 học về tương tức [[w9]], em hiểu trên lý thuyết. Lật sổ ra thì thấy đúng là một ngày của em có rất nhiều người góp vào.\n\nEm cũng thấy có những dòng em cảm ơn chính mình, vì đã xung phong trả lời, vì đã cho bản thân khóc khi yếu đuối. Hôm đầu ngồi trước Padlet, em không viết nổi dòng nào như vậy [[w1]]. Sau buổi Final Pitch ngày 1/12, em ghi: \"Có lẽ việc thuyết trình không đáng sợ đến thế\" [[p1]]. Người viết câu đó hồi tháng 9 còn gõ \"sợ con người\"."
+    "text": "Đọc lại cuốn sổ, em thấy nhiều dòng nhất là về người khác: bác lái xe, anh shipper, bạn che ô cho em đi học, mẹ gửi đồ lên. Tuần 9 học về tương tức [[w9]], em mới hiểu trên lý thuyết. Lật sổ ra mới thấy một ngày của em có rất nhiều người góp vào.\n\nCũng có những dòng em cảm ơn chính mình, vì đã xung phong trả lời, vì đã cho bản thân khóc khi yếu đuối. Hồi tháng 9 ngồi trước Padlet, em không nghĩ ra nổi một điểm mạnh, chỉ gõ được \"sợ con người\" [[w1]]. Đến 1/12, sau buổi Final Pitch, em ghi vào sổ: \"Có lẽ việc thuyết trình không đáng sợ đến thế\" [[p1]]."
    },
    {
     "id": "bang-tu-cham",
     "title": "Tự nhìn lại: làm được gì, chưa làm được gì",
-    "text": "Đây là sáu điều em đã học, chuyện của em liên quan đến từng điều và mức độ em làm được đến giờ. Em ghi cả những chỗ mình chưa làm được.",
+    "text": "Em tự chấm theo ba mức: còn khó, đang tập và đã khá hơn. Có hai điều em vẫn thấy khó, là dừng lại khi quá tải và buông những chuyện ngoài tầm tay.",
     "table": [
      [
       "Gọi tên cảm xúc",
@@ -1631,7 +1631,7 @@ window.SONG = {
    {
     "id": "mang-theo",
     "title": "Năm việc em mang theo",
-    "text": "Em hay làm việc theo hứng, nên nếu hứa \"mỗi ngày\" thì rất dễ bỏ dở. Vì vậy em gắn mỗi việc với một tình huống cụ thể, cứ gặp tình huống đó thì làm.",
+    "text": "Em hay làm việc theo hứng, hứa \"mỗi ngày\" thì rất dễ bỏ dở. Nên em gắn mỗi việc với một tình huống, gặp thì làm.",
     "plan": [
      [
       "Khi sắp cáu ở nhà",
@@ -1658,7 +1658,7 @@ window.SONG = {
    {
     "id": "ket",
     "title": "Nếu được điền lại Padlet hôm đầu",
-    "text": "Ở ô điểm yếu, chắc em vẫn ghi gần như cũ. Em vẫn ngại đám đông, vẫn hay để ý nét mặt người khác, vẫn có tuần buông xuôi.\n\nNhưng ô điểm mạnh thì lần này em có điều để ghi: em biết mình đang cảm thấy gì, và nói ra được khi mình chưa ổn."
+    "text": "Ở ô điểm yếu, chắc em vẫn ghi gần như cũ. Em vẫn ngại đám đông, vẫn hay để ý nét mặt người khác, vẫn có tuần buông xuôi.\n\nCòn ô điểm mạnh thì em ghi được rồi: biết mình đang cảm thấy gì, và nói ra được khi mình chưa ổn."
    }
   ]
  },

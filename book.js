@@ -128,5 +128,5 @@
     if (reduce.matches) { s = 0; rest(); } else new IntersectionObserver((es, ob) => es.forEach(x => { if (x.isIntersecting) { ob.disconnect(); setTimeout(() => { if (s < 0 && !busy && !dr) go(0); }, 450); } }), { threshold: .55 }).observe(stage);
     root._go = go; window.BOOK.face = face;
   }
-  window.BOOK = { init, svg, ground: GR };
+  window.BOOK = { init, svg, ground: GR, kit: { o, f, e, r, tx } };
 })();

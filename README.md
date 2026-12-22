@@ -10,6 +10,7 @@ Trang tĩnh, không cần cài đặt hay build. Mở `index.html` là chạy.
 | `assets/pitch/` | Ảnh Final Pitch |
 | `river.js` | Con sông (WebGL2, có bản SVG dự phòng) |
 | `book.js`, `book.css` | Quyển sổ biết ơn lật trang và 30 hình minh họa |
+| `art.js`, `scenes.css` | Bìa minh họa cho sách và phim, áp phích mười tuần, các cảnh trong Final Reflection |
 | `prints.js`, `prints.css` | Mười bản khắc của mười tuần |
 | `app.js`, `styles.css`, `index.html` | Giao diện |
 
