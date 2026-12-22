@@ -9,53 +9,49 @@
   const inl = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/ ?\[\[([wrp])(\d+)\]\]/g, (m, k, n) => ' ' + ref(k, +n));
   const prose = t => String(t || '').trim().split(/\n\s*\n/).map(p => `<p>${inl(p.trim())}</p>`).join('');
   const words = t => String(t || '').replace(/\[\[\w+\]\]|[*]/g, ' ').trim().split(/\s+/).length;
-  const mins = n => Math.max(1, Math.round(n / 220));
+  const cap = s => { s = s.trim(); s = s[0].toUpperCase() + s.slice(1); return /[.!?"]$/.test(s) ? s : s + '.'; };
   const C = D.course, S = D.student;
 
   /* ---------- lời ngỏ ---------- */
   $('#who').innerHTML = [['Sinh viên', S.name], ['MSSV', S.id], ['Giảng viên', C.lecturer], ['Học kỳ', 'I, 2026–2027']].map(a => `<div><dt>${a[0]}</dt><dd>${esc(a[1])}</dd></div>`).join('');
   $('#intro').innerHTML = prose(D.intro);
-  const wFinal = D.final.sections.reduce((a, s) => a + words(s.text) + words((s.table || s.plan || []).flat().join(' ')), 0);
-  const wAll = wFinal + words(D.letter.body) + D.weeks.reduce((a, w) => a + words(w.text), 0) + D.works.reduce((a, w) => a + words(w.groupText) + words(w.mineText), 0) + D.pitches.reduce((a, p) => a + words(p.text), 0);
-  $('#ways').innerHTML = [['#final-reflection', mins(wFinal), 'Chỉ đọc bài Final Reflection. Mỗi ý trong bài đều dẫn về đúng tuần, đúng tác phẩm em lấy ra.'],
-    ['#muoi-tuan', mins(wFinal) + 10, 'Lướt một câu của từng tuần, xem ảnh sản phẩm các nhóm, rồi đọc Final Reflection.'],
-    ['#tuan-1', mins(wAll), 'Đọc hết từ Tuần 1. Cuối mỗi bài có nút sang bài kế tiếp.']].map(a => `<a class="way" href="${a[0]}"><b>${a[1]} phút</b><span>${a[2]}</span></a>`).join('');
-  $('#req').innerHTML = [['Đủ 10 bài chiêm nghiệm hằng tuần', '#muoi-tuan', 'Mười tuần'], ['Nhật ký biết ơn 30 ngày', '#biet-on', 'Ba mươi ngày biết ơn'], ['Quá trình thực hành và chiêm nghiệm', '#bang-tu-cham', 'Bảng tự kiểm tra'], ['Dẫn chứng thực tế, liên hệ lý thuyết', '#final-reflection', 'Final Reflection'], ['Chiêm nghiệm về Book/Film Review', '#tac-pham', 'Sách và phim'], ['Chiêm nghiệm về Final Pitch', '#final-pitch', 'Final Pitch']].map(a => `<div><dt>${a[0]}</dt><dd><a href="${a[1]}">${a[2]}</a></dd></div>`).join('');
+
 
   /* ---------- mười tuần ---------- */
   $('#stages').innerHTML = D.modules.map((m, i) => `<section class="stage s${i}">
     <header class="wrap"><p>${esc(m.stage)}</p><h3>${esc(m.title)}</h3><p class="sub">${esc(m.subtitle)}</p></header>
-    <ol class="wrap wks">${D.weeks.filter(w => w.module === i).map((w, k) => `<li><i class="rv" style="top:46%" data-rv="${k % 2 ? .445 : .555} ${(.034 + w.no * .0022).toFixed(4)} ${(.25 + w.no * .075).toFixed(2)} 0" data-rm="${k % 2 ? .035 : .07} .02 ${(.25 + w.no * .075).toFixed(2)} 0"></i><a class="wk" href="#tuan-${w.no}"><span class="plate">${PRINT(w.ill)}</span><span class="wk-t"><span class="wk-n">Tuần ${w.no}<time>${w.date}</time></span><strong>${esc(w.title)}</strong><q>${esc(w.pull)}</q></span></a></li>`).join('')}</ol></section>`).join('');
+    <ol class="wrap wks">${D.weeks.filter(w => w.module === i).map((w, k) => `<li><i class="rv" style="top:46%" data-rv="${k % 2 ? .445 : .555} ${(.034 + w.no * .0022).toFixed(4)} ${(.25 + w.no * .075).toFixed(2)} 0" data-rm="${k % 2 ? .035 : .07} .02 ${(.25 + w.no * .075).toFixed(2)} 0"></i><a class="wk" href="#tuan-${w.no}"><span class="plate">${PRINT(w.ill)}</span><span class="wk-t"><span class="wk-n">Tuần ${w.no}<time>${w.date}</time></span><strong>${esc(w.title)}</strong><span class="keys"><b>Bài học:</b> ${esc(w.keys)}</span><q>${esc(cap(w.pull))}</q></span></a></li>`).join('')}</ol></section>`).join('');
 
   /* ---------- biết ơn ---------- */
-  const G = D.gratitude; $('#gratIntro').innerHTML = prose(G.intro);
-  const real = t => t && !/^Ví dụ:/.test(t), has = d => d.items.some(real); let day = 0;
-  $('#gratBook').innerHTML = `<div class="stones" role="group" aria-label="Chọn ngày">${G.days.map((d, i) => `<button type="button" data-d="${i}" class="${has(d) ? 'full' : ''}" aria-label="Ngày ${d.day}">${d.day}</button>`).join('')}</div><div class="page" id="gPage" aria-live="polite"></div>${G.photos.length ? `<div class="g-photos">${G.photos.map(p => fig({ src: p.src || p, cap: p.cap || p.caption || '' })).join('')}</div>` : ''}`;
-  function showDay(i) { day = (i + G.days.length) % G.days.length; const d = G.days[day]; $$('.stones button').forEach((b, k) => b.setAttribute('aria-pressed', k === day));
-    $('#gPage').innerHTML = `<h3>Ngày ${d.day}${d.date ? `<time>${esc(d.date)}</time>` : ''}</h3><ol>${d.items.map(t => `<li class="${real(t) ? '' : 'ph'}">${esc(t || 'Chép lại từ sổ tay…')}</li>`).join('')}</ol>${d.note ? `<p>${esc(d.note)}</p>` : ''}<div><button type="button" data-s="-1">Ngày trước</button><button type="button" data-s="1">Ngày sau</button></div>`; }
-  $('#gratBook').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.classList.contains('zm')) return; if (b.dataset.d) showDay(+b.dataset.d); else if (b.dataset.s) { const s = b.dataset.s; showDay(day + +s); $(`#gPage [data-s="${s}"]`).focus({ preventScroll: true }); } }); showDay(0);
+  const G = D.gratitude; BOOK.init($('#gratBook'), G, { esc, prose, ref, reduce });
 
   /* ---------- sách và phim ---------- */
   const HUE = ['#D19A2E', '#6B2A1C', '#B4472A', '#1F6B5E', '#C9B98A', '#22335F', '#A83A2A', '#33443E', '#2E7C6C', '#416A8C', '#C87A2B', '#4A5F86'];
-  $('#shelf').innerHTML = D.works.map((w, i) => `<a class="spine ${w.type}${w.mine ? ' mine' : ''}" href="#tac-pham-${w.id}" style="--c:${HUE[i]};--h:${[92, 100, 96, 88, 98, 94, 86, 90, 100, 84, 97, 91][i]}%;--t:${i === 0 || i === 4 || i === 10 ? '#13231F' : '#F3F6EF'}"><span class="sp-b"><b>${esc(w.title)}</b><i>${w.group ? 'Nhóm ' + w.group : 'Xem thêm'}</i></span><span class="sp-o"><small>${w.type === 'film' ? 'Phim' : 'Sách'}${w.mine ? ', nhóm em' : ''}</small><strong>${esc(w.title)}</strong><q>${esc(w.pull)}</q></span></a>`).join('');
+  const HT = [92, 100, 96, 88, 98, 94, 86, 90, 100, 84, 97, 91], dark = i => i === 0 || i === 4 || i === 10;
+  $('#shelf').innerHTML = D.works.map((w, i) => `<a class="spine ${w.type}${w.mine ? ' mine' : ''}" href="#tac-pham-${w.id}" data-i="${i}" style="--c:${HUE[i]};--h:${HT[i]}%;--t:${dark(i) ? '#13231F' : '#F3F6EF'}"><span class="bk"><b>${esc(w.title)}</b><i>${w.group ? 'Nhóm ' + w.group : 'Xem thêm'}</i></span></a>`).join('');
+  /* Khung xem trước đứng yên một chỗ, gáy sách không đổi bề rộng, nên chuột trỏ đâu là chọn đúng cuốn đó. */
+  const peek = $('#peek'); let pk = -1;
+  function show(i) { if (i === pk) return; pk = i; const w = D.works[i]; peek.style.cssText = `--c:${HUE[i]};--t:${dark(i) ? '#13231F' : '#F3F6EF'}`; peek.innerHTML = `<div><small>${w.type === 'film' ? 'Phim' : 'Sách'}, ${w.group ? 'nhóm ' + w.group : 'review bổ sung'}${w.mine ? ' (nhóm em)' : ''}</small><strong>${esc(w.title)}</strong><span>${esc(w.creator)}${w.year ? ', ' + w.year : ''}</span><q>${esc(cap(w.pull))}</q></div>`; $$('.spine').forEach((s, k) => s.classList.toggle('sel', k === i)); }
+  $('#shelf').addEventListener('pointerover', e => { const s = e.target.closest('.spine'); if (s && e.pointerType !== 'touch') show(+s.dataset.i); });
+  $('#shelf').addEventListener('focusin', e => { const s = e.target.closest('.spine'); if (s) show(+s.dataset.i); }); show(0);
 
   /* ---------- final pitch ---------- */
   function fig(m, i) { return `<figure><button type="button" class="zm" data-src="${m.src}" data-cap="${esc(m.cap)}" aria-label="Phóng to: ${esc(m.cap)}"><img src="${m.src}" alt="${esc(m.cap)}" loading="lazy" decoding="async"></button><figcaption>${esc(m.cap)}</figcaption></figure>`; }
-  const RINGS = [['Một mình với cảm xúc', 'Năm dự án để tự làm một mình, theo ngày hoặc theo lúc cần.'], ['Ngồi xuống với một người khác', 'Bốn dự án cần có người ngồi đối diện, tính cả bàn cờ của nhóm em.'], ['Nói ra giữa nhiều người', 'Hai dự án mở cửa cho người lạ.']];
-  $('#pitchLede').textContent = 'Xếp mười một sản phẩm cạnh nhau, em thấy chúng chia thành ba vòng, đi đúng lối của môn học: từ mình, sang người đối diện, ra cộng đồng.';
+  const RINGS = [['Hiểu mình', 'Năm dự án giúp mỗi người tự chăm sóc cảm xúc của mình.'], ['Hiểu người đối diện', 'Bốn dự án dành cho hai người trở lên, tính cả boardgame của nhóm em.'], ['Kết nối cộng đồng', 'Hai dự án để chia sẻ với nhiều người.']];
+  $('#pitchLede').textContent = 'Xếp mười một sản phẩm cạnh nhau, em thấy có thể chia thành ba nhóm, cũng đúng trình tự của môn học: hiểu mình trước, rồi đến người đối diện, sau cùng là cộng đồng.';
   const P1 = D.pitches[0];
   $('#pitchMine').innerHTML = `<article class="mine-p"><div class="mp-imgs">${P1.imgs.map(fig).join('')}</div><div class="mp-t"><p class="who">Nhóm 1, nhóm em</p><h3>${esc(P1.title)}</h3><div class="prose">${prose(P1.text)}</div></div></article>`;
   $('#pitchRings').innerHTML = RINGS.map((r, i) => `<section class="ring r${i}"><header><svg viewBox="0 0 60 60" aria-hidden="true">${[8, 17, 26].map((q, k) => `<circle cx="30" cy="30" r="${q}" class="${k === i ? 'on' : ''}"/>`).join('')}</svg><h3>${r[0]}</h3><p>${r[1]}</p></header><ul>${D.pitches.filter(p => p.ring === i && !p.mine).map(p => `<li><a class="pj" href="#pitch-${p.id}"><span class="pj-i"><img src="${p.imgs[p.id === 6 ? 0 : p.id === 5 ? 2 : 0].src}" class="${[5, 6, 8, 9, 10, 2].includes(p.id) ? 'mid' : ''}" alt="" loading="lazy" decoding="async"></span><span class="who">Nhóm ${p.id}, ${esc(p.kind)}</span><strong>${esc(p.title)}</strong><span class="ln1">${esc(p.line)}</span></a></li>`).join('')}</ul></section>`).join('');
 
   /* ---------- final reflection ---------- */
   $('#finalTitle').textContent = D.final.title;
-  const LV = ['', 'Còn chật vật', 'Đang tập', 'Khá hơn'];
-  const table = t => `<div class="chk" role="table" aria-label="Bảng tự kiểm tra"><div role="row" class="hd"><span role="columnheader">Điều đã học</span><span role="columnheader">Chuyện thật</span><span role="columnheader">Đến giờ</span></div>${t.map(r => `<div role="row"><span role="cell"><b>${esc(r[0])}</b>${ref('w', r[1].slice(1))}</span><span role="cell">${esc(r[2])}</span><span role="cell"><i class="lv l${r[4]}"><s></s><s></s><s></s>${LV[r[4]]}</i>${esc(r[3])}</span></div>`).join('')}</div>`;
+  const LV = ['', 'Còn khó', 'Đang tập', 'Đã khá hơn'];
+  const table = t => `<div class="chk" role="table" aria-label="Bảng tự nhìn lại"><div role="row" class="hd"><span role="columnheader">Điều đã học</span><span role="columnheader">Chuyện của em</span><span role="columnheader">Hiện tại</span></div>${t.map(r => `<div role="row"><span role="cell"><b>${esc(r[0])}</b>${ref('w', r[1].slice(1))}</span><span role="cell">${esc(r[2])}</span><span role="cell"><i class="lv l${r[4]}"><s></s><s></s><s></s>${LV[r[4]]}</i>${esc(r[3])}</span></div>`).join('')}</div>`;
   const plan = p => `<dl class="plan">${p.map(r => `<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>`;
   const essay = () => D.final.sections.map(s => `<section class="es" ID="${s.id}"><h3>${esc(s.title)}</h3><div class="prose">${prose(s.text)}</div>${s.table ? table(s.table) : ''}${s.plan ? plan(s.plan) : ''}</section>`).join('');
   $('#essay').innerHTML = essay().replace(/ID=/g, 'id=');
-  const L = D.letter; $('#letter').innerHTML = `<p class="place">${esc(L.place)}</p><h3>${esc(L.salutation)}</h3><div class="prose fold" id="fold">${prose(L.body)}<p class="sign">${esc(L.signoff)}<br><b>${esc(L.signature)}</b></p></div><button type="button" id="unfold" aria-expanded="false" aria-controls="fold">Mở hết lá thư</button>`;
-  $('#unfold').onclick = e => { const o = $('#fold').classList.toggle('open'); e.target.setAttribute('aria-expanded', o); e.target.textContent = o ? 'Gấp thư lại' : 'Mở hết lá thư'; };
+  const L = D.letter; $('#letter').innerHTML = `<p class="place">${esc(L.place)}</p><h3>${esc(L.salutation)}</h3><div class="prose fold" id="fold">${prose(L.body)}<p class="sign">${esc(L.signoff)}<br><b>${esc(L.signature)}</b></p></div><button type="button" id="unfold" aria-expanded="false" aria-controls="fold">Đọc cả lá thư</button>`;
+  $('#unfold').onclick = e => { const o = $('#fold').classList.toggle('open'); e.target.setAttribute('aria-expanded', o); e.target.textContent = o ? 'Gấp thư lại' : 'Đọc cả lá thư'; };
   $('#thanks').innerHTML = '<h3>Lời cảm ơn</h3>' + L.thanks.map(t => `<div><h4>${esc(t.label)}<span>${esc(t.name)}</span></h4>${prose(t.text)}</div>`).join('');
   $('#refs').innerHTML = D.references.map(r => `<li>${esc(r)}</li>`).join('');
   $('#footWho').textContent = `${S.name}, ${C.university}, tháng 12 năm 2026`;
@@ -66,11 +62,23 @@
   const nm = x => x.d.title;
   function page(x, H) {
     const d = x.d; H = H || 'h2';
-    if (x.k === 'w') return `<aside><span class="plate">${PRINT(d.ill)}</span><h3>Từ bài giảng</h3><dl>${d.anchors.map(a => `<dt>${esc(a[0])}</dt><dd>${esc(a[1])}</dd>`).join('')}</dl><h3>Trong buổi học</h3><p>${esc(d.practice)}</p><h3>Đọc thêm theo đề cương</h3><ul>${d.readings.map(r => `<li>${esc(r)}</li>`).join('')}</ul></aside><article><p class="who">Tuần ${d.no}, ${d.date}</p><${H} class="t">${esc(d.title)}</${H}><div class="prose">${prose(d.text)}</div>${rel(x)}</article>`;
-    if (x.k === 'r') return `<aside><div class="cover" style="--c:${HUE[d.id - 1]};--t:${[1, 5, 11].includes(d.id) ? '#13231F' : '#F3F6EF'}"><small>${d.type === 'film' ? 'Phim' : 'Sách'}</small><b>${esc(d.title)}</b><span>${esc(d.creator)}${d.year ? ', ' + d.year : ''}</span></div>${d.members ? `<h3>Nhóm thực hiện</h3><p>${esc(d.members.join(', '))}</p>` : ''}<h3>Gắn với bài học</h3><p class="refs-in">${d.weeks.map(w => ref('w', w)).join(' ')}</p></aside><article><p class="who">${d.group ? 'Nhóm ' + d.group + (d.date ? ', ' + d.date : '') : 'Review bổ sung'}</p><${H} class="t">${esc(d.title)}</${H}>${d.groupText ? `<h3>${d.mine ? 'Nhóm em mang gì tới lớp' : 'Góc nhìn của nhóm bạn'}</h3><div class="prose">${prose(d.groupText)}</div><h3>Phần nghĩ của em</h3>` : ''}<div class="prose">${prose(d.mineText)}</div></article>`;
-    return `<aside class="gal n${d.imgs.length}">${d.imgs.map(fig).join('')}<h3>Gắn với bài học</h3><p class="refs-in">${d.weeks.map(w => ref('w', w)).join(' ')}</p></aside><article><p class="who">Nhóm ${d.id}, ${esc(d.kind)}</p><${H} class="t">${esc(d.title)}</${H}><div class="prose">${prose(d.text)}</div></article>`;
+    if (x.k === 'w') return `<aside><span class="plate">${PRINT(d.ill)}</span><h3>Hoạt động trong buổi học</h3><p>${esc(d.practice)}</p><h3>Đọc thêm theo đề cương</h3><ul>${d.readings.map(r => `<li>${esc(r)}</li>`).join('')}</ul></aside><article><p class="who">Tuần ${d.no}, ${d.date}</p><${H} class="t">${esc(d.title)}</${H}>${lesson(d.lesson)}<h3 class="mine-h">Chiêm nghiệm của em</h3><div class="prose">${prose(d.text)}</div>${rel(x)}</article>`;
+    if (x.k === 'r') return `<aside><div class="cover" style="--c:${HUE[d.id - 1]};--t:${[1, 5, 11].includes(d.id) ? '#13231F' : '#F3F6EF'}"><small>${d.type === 'film' ? 'Phim' : 'Sách'}</small><b>${esc(d.title)}</b><span>${esc(d.creator)}${d.year ? ', ' + d.year : ''}</span></div>${d.members ? `<h3>Nhóm thực hiện</h3><p>${esc(d.members.join(', '))}</p>` : ''}<h3>Liên quan đến bài học</h3><p class="refs-in">${d.weeks.map(w => ref('w', w)).join(' ')}</p></aside><article><p class="who">${d.group ? 'Nhóm ' + d.group + (d.date ? ', ' + d.date : '') : 'Review bổ sung'}</p><${H} class="t">${esc(d.title)}</${H}>${d.groupText ? `<h3>${d.mine ? 'Phần trình bày của nhóm em' : 'Phần trình bày của nhóm bạn'}</h3><div class="prose">${prose(d.groupText)}</div><h3>Suy nghĩ của em</h3>` : ''}<div class="prose">${prose(d.mineText)}</div></article>`;
+    return `<aside class="gal n${d.imgs.length}">${d.imgs.map(fig).join('')}<h3>Liên quan đến bài học</h3><p class="refs-in">${d.weeks.map(w => ref('w', w)).join(' ')}</p></aside><article><p class="who">Nhóm ${d.id}, ${esc(d.kind)}</p><${H} class="t">${esc(d.title)}</${H}><div class="prose">${prose(d.text)}</div></article>`;
   }
-  function rel(x) { const a = D.works.filter(w => w.weeks.includes(x.n)).map(w => `<a class="ref" href="#tac-pham-${w.id}">${esc(w.title)}</a>`).concat(D.pitches.filter(p => p.weeks.includes(x.n)).map(p => `<a class="ref" href="#pitch-${p.id}">${esc(p.title)}</a>`)); return a.length ? `<p class="rel">Gặp lại bài này trong ${a.join(' ')}</p>` : ''; }
+  /* kiến thức của buổi học, mỗi kiểu nội dung có một cách trình bày */
+  function lesson(L) {
+    const B = b => (b.chain ? `<ol class="l-chain">${b.chain.map((c, i) => `<li${b.hot === i ? ' class="hot"' : ''}>${esc(c)}</li>`).join('')}</ol>` : '')
+      + (b.tags ? `<ul class="l-tags">${b.tags.map(c => `<li>${esc(c)}</li>`).join('')}</ul>` : '')
+      + (b.pairs ? `<ul class="l-pairs">${b.pairs.map(c => `<li><span>${esc(c[0])}</span><span>${esc(c[1])}</span></li>`).join('')}</ul>` : '')
+      + (b.list ? `<dl class="l-list">${b.list.map(c => `<div><dt>${esc(c[0])}</dt><dd>${esc(c[1][0].toUpperCase() + c[1].slice(1))}</dd></div>`).join('')}</dl>` : '')
+      + (b.vs ? `<div class="l-vs">${b.vs.map(c => `<div><h5>${esc(c[0])}</h5><ul>${c[1].map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>` : '')
+      + (b.ice ? `<div class="l-ice">${b.ice.map(c => `<div><h5>${esc(c[0])}</h5><p>${esc(cap(c[1]))}</p></div>`).join('')}</div>` : '')
+      + (b.rings ? `<div class="l-rings"><div><h5>${esc(b.rings[1][0])}</h5><p>${esc(cap(b.rings[1][1]))}</p><div><h5>${esc(b.rings[0][0])}</h5><p>${esc(cap(b.rings[0][1]))}</p></div></div></div>` : '')
+      + (b.p ? `<p>${esc(b.p)}</p>` : '');
+    return `<section class="lesson"><h3>Em học được gì trên lớp</h3><p class="lead">${esc(L.lead)}</p>${L.blocks.map(b => `<div class="lb"><h4>${esc(b.h)}</h4>${B(b)}</div>`).join('')}</section>`;
+  }
+  function rel(x) { const a = D.works.filter(w => w.weeks.includes(x.n)).map(w => `<a class="ref" href="#tac-pham-${w.id}">${esc(w.title)}</a>`).concat(D.pitches.filter(p => p.weeks.includes(x.n)).map(p => `<a class="ref" href="#pitch-${p.id}">${esc(p.title)}</a>`)); return a.length ? `<p class="rel">Bài học này còn xuất hiện trong: ${a.join(' ')}</p>` : ''; }
   const rd = $('#reader'); let idx = -1, from = null, pushed = 0;
   const parse = h => { const m = /^#(tuan|tac-pham|pitch)-(\d+)$/.exec(h); if (!m) return -1; const k = { tuan: 'w', 'tac-pham': 'r', pitch: 'p' }[m[1]]; return LIST.findIndex(x => x.k === k && x.n === +m[2]); };
   const hash = x => `#${ROUTE[x.k]}-${x.n}`;
@@ -81,7 +89,7 @@
     if (!rd.open) { from = document.activeElement; rd.showModal(); document.documentElement.classList.add('lock'); }
     $('#rdBody').scrollTop = 0; $('#rdBody').focus({ preventScroll: true }); const il = $('#rdBody .ill'); if (il && !reduce.matches) requestAnimationFrame(() => il.classList.add('on'));
   }
-  function shut() { if (!rd.open) return; const x = LIST[idx]; rd.close(); document.documentElement.classList.remove('lock'); idx = -1; const a = x && document.querySelector(`main a[href="${hash(x)}"]:not(.ref):not(.way)`); const back = (from && from !== document.body && from.isConnected) ? from : a; if (back) back.focus({ preventScroll: true }); }
+  function shut() { if (!rd.open) return; const x = LIST[idx]; rd.close(); document.documentElement.classList.remove('lock'); idx = -1; const a = x && document.querySelector(`main a[href="${hash(x)}"]:not(.ref)`); const back = (from && from !== document.body && from.isConnected) ? from : a; if (back) back.focus({ preventScroll: true }); }
   function route() { const i = parse(location.hash); if (i >= 0) open(i); else shut(); }
   function leave() { const y = scrollY; if (pushed > 0) { history.go(-pushed); pushed = 0; } else { history.replaceState(null, '', location.pathname + location.search); route(); } requestAnimationFrame(() => scrollTo(0, y)); }
   document.addEventListener('click', e => {
@@ -137,7 +145,7 @@
 
   /* ---------- in và PDF ---------- */
   function fillPrint() { if ($('#printAll').childElementCount) return; $('#printAll').innerHTML = `<section class="pr-cover"><h1>Đi như một dòng sông</h1><p>Sổ chiêm nghiệm cuối khóa, học phần ${esc(C.name)} (${C.code})</p><p>${esc(S.name)}, MSSV ${S.id}<br>Giảng viên: ${esc(C.lecturer)}<br>${esc(C.university)}</p><h2>Mục lục</h2><ol><li>Phần 1: Mười tuần chiêm nghiệm</li><li>Nhật ký biết ơn 30 ngày</li><li>Sách và phim</li><li>Final Pitch của 11 nhóm</li><li>Phần 2: Final Reflection</li></ol><div class="prose">${prose(D.intro)}</div></section>`
-    + [['w', 'Mười tuần'], ['g'], ['r', 'Sách và phim'], ['p', 'Final Pitch']].map(a => a[0] === 'g' ? `<section class="pr-sec"><h1>Ba mươi ngày biết ơn</h1>${prose(G.intro)}<div class="pr-days">${G.days.map(d => `<div><b>Ngày ${d.day}</b> ${esc(d.date)}<ol>${d.items.map(t => `<li>${real(t) ? esc(t) : '&nbsp;'}</li>`).join('')}</ol></div>`).join('')}</div></section>` : `<section class="pr-sec"><h1>${a[1]}</h1>${LIST.filter(x => x.k === a[0]).map(x => `<div class="pr-item k-${a[0]}">${page(x, 'h2')}</div>`).join('')}</section>`).join('')
+    + [['w', 'Mười tuần'], ['g'], ['r', 'Sách và phim'], ['p', 'Final Pitch']].map(a => a[0] === 'g' ? `<section class="pr-sec"><h1>Ba mươi ngày biết ơn</h1>${prose(G.intro)}<div class="pr-days">${G.days.map(d => `<div>${BOOK.svg(d.pic)}<b>Ngày ${d.day}</b> ${esc(d.date)}<p>Mình biết ơn</p><ol>${d.items.map(t => `<li>${esc(t) || '&nbsp;'}</li>`).join('')}</ol></div>`).join('')}</div></section>` : `<section class="pr-sec"><h1>${a[1]}</h1>${LIST.filter(x => x.k === a[0]).map(x => `<div class="pr-item k-${a[0]}">${page(x, 'h2')}</div>`).join('')}</section>`).join('')
     + `<section class="pr-sec"><h1>Final Reflection: ${esc(D.final.title)}</h1>${essay().replace(/ ID="[^"]*"/g, '')}<h2>${esc(L.salutation)}</h2><p>${esc(L.place)}</p>${prose(L.body)}<p>${esc(L.signoff)}<br>${esc(L.signature)}</p><h2>Lời cảm ơn</h2>${L.thanks.map(t => `<h3>${esc(t.label)}: ${esc(t.name)}</h3>${prose(t.text)}`).join('')}<h2>Tài liệu tham khảo</h2><ol>${D.references.map(r => `<li>${esc(r)}</li>`).join('')}</ol></section>`; $$('#printAll img').forEach(i => { i.loading = 'eager'; }); }
   addEventListener('beforeprint', fillPrint); window.__print = fillPrint;
   $('#printBtn').onclick = () => { fillPrint(); Promise.all($$('#printAll img').map(i => i.decode().catch(() => 0))).then(() => print()); };

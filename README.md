@@ -9,14 +9,13 @@ Trang tĩnh, không cần cài đặt hay build. Mở `index.html` là chạy.
 | `content.js` | Toàn bộ chữ: 10 tuần, 12 tác phẩm, 11 pitch, Final Reflection, nhật ký biết ơn, thư |
 | `assets/pitch/` | Ảnh Final Pitch |
 | `river.js` | Con sông (WebGL2, có bản SVG dự phòng) |
+| `book.js`, `book.css` | Quyển sổ biết ơn lật trang và 30 hình minh họa |
 | `prints.js`, `prints.css` | Mười bản khắc của mười tuần |
 | `app.js`, `styles.css`, `index.html` | Giao diện |
 
-## Điền nhật ký biết ơn
+## Sửa nhật ký biết ơn
 
-Trong `content.js`, tìm `"gratitude"`. Mỗi ngày có ba dòng trong `items`, thêm ngày vào `date` nếu muốn. Ngày nào có chữ thì viên đá của ngày đó tự đổi màu.
-
-Ảnh chụp sổ tay: bỏ ảnh vào `assets/`, rồi thêm vào `"photos"` theo mẫu `{ "src": "assets/ten-anh.jpg", "cap": "Trang sổ tuần 1" }`.
+Trong `content.js`, tìm `"gratitude"`. Mỗi ngày có ba dòng trong `items`, viết phần sau chữ "Mình biết ơn". Muốn ghi ngày tháng thì thêm vào `date`. `pic` là hình của ngày đó. `tag` là loại của ba dòng, dùng để đếm ở trang cuối: `p` có người khác, `m` việc mình làm được, `n` chuyện nhỏ.
 
 ## Nộp bản PDF
 

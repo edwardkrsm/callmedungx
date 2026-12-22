@@ -10,8 +10,9 @@
 <meta property="og:description" content="Sổ chiêm nghiệm cuối khóa của Hoàng Mạnh Dũng, FLF1010.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B4A42'/%3E%3Cpath d='M-2 11c8-5 10 5 18 0s10-3 18 0M-2 18c8-5 10 5 18 0s10-3 18 0M-2 25c8-5 10 5 18 0s10-3 18 0' fill='none' stroke='%23D7EBDD' stroke-width='2.6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400..650;1,7..72,400..600&family=Phudu:wght@400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400..650;1,7..72,400..600&family=Patrick+Hand&family=Phudu:wght@400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="prints.css">
+<link rel="stylesheet" href="book.css">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -47,35 +48,28 @@
 </section>
 
 <section class="ngo wrap" id="loi-ngo">
-  <i class="rv" style="top:110px" data-rv=".88 .075 .07 0" data-rm=".955 .032 .07 0"></i>
-  <i class="rv" style="top:62%" data-rv=".935 .045 .1 0" data-rm=".955 .03 .1 0"></i>
+  <i class="rv" style="top:110px" data-rv=".84 .08 .07 0" data-rm=".955 .032 .07 0"></i>
+  <i class="rv" style="top:62%" data-rv=".83 .055 .1 0" data-rm=".955 .03 .1 0"></i>
   <i class="rv" style="top:100%" data-rv="-" data-rm=".955 .024 .12 0"></i>
   <div class="ngo-text prose" id="intro"></div>
-  <div class="ways">
-    <h2>Cô có bao nhiêu thời gian?</h2>
-    <div id="ways"></div>
-    <details class="req"><summary>Yêu cầu của đề cương nằm ở đâu</summary><dl id="req"></dl></details>
-  </div>
 </section>
 
 <section class="tuan" id="muoi-tuan">
   <i class="rv" style="top:0" data-rv=".74 .045 .2 0" data-rm="-"></i><i class="rv" style="top:150px" data-rv="-" data-rm=".055 .022 .17 0"></i>
-  <header class="head wrap"><h2>Mười tuần</h2><p>Mười bài chiêm nghiệm sau mười buổi lý thuyết. Mỗi tuần ở đây chỉ để lại một câu, bấm vào để đọc cả bài.</p></header>
+  <header class="head wrap"><h2>Mười tuần</h2><p>Mười buổi lý thuyết, mười bài chiêm nghiệm. Bấm vào từng tuần để xem em đã học gì trên lớp và nghĩ gì sau buổi học.</p></header>
   <div id="stages"></div>
 </section>
 
 <section class="bon" id="biet-on">
   <i class="rv" style="top:0" data-rv=".515 .04 1 0" data-rm=".045 .022 1 0"></i>
-  <div class="wrap on-grid">
-    <header class="head"><h2>Ba mươi ngày biết ơn</h2><div id="gratIntro"></div></header>
-    <div class="on-book" id="gratBook"></div>
-  </div>
+  <header class="head wrap"><h2>Ba mươi ngày<br>biết ơn</h2><p>Mỗi ngày ba điều. Bấm vào trang hoặc kéo mép giấy để lật, hay chọn một hình bên dưới để tới ngày đó.</p></header>
+  <div class="wrap" id="gratBook"></div>
   <i class="rv" style="top:34%" data-rv=".51 .038 1.02 0" data-rm=".045 .024 1.02 0"></i><i class="rv" style="top:66%" data-rv=".525 .042 1.03 0" data-rm=".045 .024 1.03 0"></i>
 </section>
 
 <section class="ke" id="tac-pham">
-  <i class="rv" style="top:0" data-rv=".80 .055 1.05 0" data-rm=".9 .02 1.05 0"></i><header class="head wrap"><h2>Sách và phim</h2><p>Mười một nhóm review và một phim xem thêm trong buổi cuối kỳ. Em ghi lại góc nhìn của từng nhóm, rồi tới phần nghĩ của riêng mình.</p></header>
-  <div class="shelf wrap" id="shelf"></div>
+  <i class="rv" style="top:0" data-rv=".80 .055 1.05 0" data-rm=".9 .02 1.05 0"></i><header class="head wrap"><h2>Sách và phim</h2><p>Phần review của mười một nhóm và một phim bổ sung. Mỗi bài gồm nội dung nhóm trình bày và suy nghĩ của em. Bấm vào gáy sách để đọc.</p></header>
+  <div class="wrap lib"><div class="peek" id="peek" aria-hidden="true"></div><div class="shelf" id="shelf"></div></div>
   <i class="rv" style="top:46%" data-rv=".945 .065 1.08 0" data-rm=".955 .024 1.08 0"></i>
   <i class="rv" style="top:100%" data-rv=".03 .05 1.12 0" data-rm=".045 .024 1.12 0"></i>
 </section>
@@ -103,7 +97,7 @@
   <div class="wrap bien-grid"><article class="sheet letter" id="letter"></article><div class="sheet thanks" id="thanks"></div></div>
   <footer class="wrap foot">
     <details class="refs"><summary>Tài liệu tham khảo</summary><ol id="refs"></ol></details>
-    <div class="foot-r"><p id="footWho"></p><button type="button" id="printBtn">In hoặc lưu PDF</button><a href="#mo-dau">Về đầu nguồn</a></div>
+    <div class="foot-r"><p id="footWho"></p><button type="button" id="printBtn">In hoặc lưu PDF</button><a href="#mo-dau">Về đầu trang</a></div>
   </footer>
 </section>
 </main>
@@ -116,6 +110,6 @@
 <dialog id="breath" aria-label="Nghe chuông và thở ba hơi"><div class="br"><div class="br-c" id="brC"></div><p id="brW" aria-live="polite"></p><p id="brN"></p><button type="button" id="brX">Quay lại đọc</button></div></dialog>
 <div id="printAll" class="print-only"></div>
 <noscript><p style="padding:2rem">Trang cần JavaScript để hiện nội dung.</p></noscript>
-<script src="content.js"></script><script src="prints.js"></script><script src="river.js"></script><script src="app.js"></script>
+<script src="content.js"></script><script src="prints.js"></script><script src="book.js"></script><script src="river.js"></script><script src="app.js"></script>
 </body>
 </html>
