@@ -1315,6 +1315,13 @@ window.SONG = {
    "id": 1,
    "mine": true,
    "ring": 1,
+   "members": [
+    "Trịnh Khánh Linh",
+    "Hoàng Mạnh Dũng",
+    "Nguyễn Đặng Gia Linh",
+    "Nguyễn Nhật Vy",
+    "Trần Thanh Hoa"
+   ],
    "title": "Hệ Mặt Trời Cảm Xúc",
    "kind": "Boardgame",
    "weeks": [
@@ -1336,7 +1343,7 @@ window.SONG = {
      "cap": "Ảnh chụp cùng bàn cờ."
     }
    ],
-   "text": "Nhóm em làm *Hệ Mặt Trời Cảm Xúc* dựa trên luật của Cờ tỷ phú, vì trò này hầu như ai cũng biết chơi. Trên bàn có 15 hành tinh cảm xúc, 150 câu hỏi và 10 thử thách Hố Đen. Người chơi dùng sao năng lượng thay cho tiền, còn các thẻ Cơ hội và Thử thách gợi để mỗi người kể chuyện của mình.\n\nChủ đề của trò chơi là do em gợi ý, từ một chuyện rất quen: điều mình nói ra thường khác với điều mình đang cảm thấy. \"Ừ, tùy bạn.\" \"Mình ổn.\" Hôm thuyết trình em phụ trách phần *Nhìn lại hành trình*, và hai câu đó nằm ngay trên slide phía sau em. Em nhớ lại bài mình viết ở Tuần 3: em cũng hay vội tự nhủ \"ổn rồi\" cho xong chuyện.\n\nKhó nhất là vừa đưa được kiến thức vào, vừa giữ cho trò chơi vẫn vui. Câu hỏi về cảm xúc không có đáp án đúng sai. Hỏi thẳng quá thì giống kiểm tra, hỏi chung chung quá thì ai cũng trả lời qua loa. Đến lúc cả nhóm ngồi chơi thử, tụi em mới thấy có những chỗ nghe hợp lý mà chơi thì vướng, nên lại sửa tiếp. Trên slide, nhóm viết rằng điều quý nhất là quá trình cùng chơi thử và lắng nghe nhau. Em cũng thấy vậy, vì đầu kỳ em với ba bạn trong nhóm còn chưa thân, mà cuối kỳ đã ngồi quanh một bàn cờ hỏi nhau về cảm xúc.\n\nHôm đó em nói còn vụng, nhưng cô và cả nhóm cùng cười nên em thấy thoải mái hẳn. Em ghi lại trong nhật ký biết ơn hôm 1/12: \"Có lẽ việc thuyết trình không đáng sợ đến thế.\"\n\nBàn cờ và slide đẹp như vậy phần lớn là nhờ Trịnh Khánh Linh."
+   "text": "Nhóm em làm *Hệ Mặt Trời Cảm Xúc* dựa trên luật của Cờ tỷ phú, vì trò này hầu như ai cũng biết chơi. Trên bàn có 15 hành tinh cảm xúc, 150 câu hỏi và 10 thử thách Hố Đen. Người chơi dùng sao năng lượng thay cho tiền, còn các thẻ Cơ hội và Thử thách gợi để mỗi người kể chuyện của mình. Đến bài này nhóm em có thêm một thành viên mới là Trần Thanh Hoa, một bạn hoạt ngôn và hài hước.\n\nChủ đề của trò chơi là do em gợi ý, từ một chuyện rất quen: điều mình nói ra thường khác với điều mình đang cảm thấy. \"Ừ, tùy bạn.\" \"Mình ổn.\" Hôm thuyết trình em phụ trách phần *Nhìn lại hành trình*, và hai câu đó nằm ngay trên slide phía sau em. Em nhớ lại bài mình viết ở Tuần 3: em cũng hay vội tự nhủ \"ổn rồi\" cho xong chuyện.\n\nKhó nhất là vừa đưa được kiến thức vào, vừa giữ cho trò chơi vẫn vui. Câu hỏi về cảm xúc không có đáp án đúng sai. Hỏi thẳng quá thì giống kiểm tra, hỏi chung chung quá thì ai cũng trả lời qua loa. Đến lúc cả nhóm ngồi chơi thử, tụi em mới thấy có những chỗ nghe hợp lý mà chơi thì vướng, nên lại sửa tiếp. Trên slide, nhóm viết rằng điều quý nhất là quá trình cùng chơi thử và lắng nghe nhau. Em cũng thấy vậy, vì đầu kỳ em với ba bạn trong nhóm còn chưa thân, mà cuối kỳ đã ngồi quanh một bàn cờ hỏi nhau về cảm xúc.\n\nHôm đó em nói còn vụng, nhưng cô và cả nhóm cùng cười nên em thấy thoải mái hẳn. Em ghi lại trong nhật ký biết ơn hôm 1/12: \"Có lẽ việc thuyết trình không đáng sợ đến thế.\"\n\nBàn cờ và slide đẹp như vậy phần lớn là nhờ Trịnh Khánh Linh."
   },
   {
    "id": 2,
@@ -1676,8 +1683,8 @@ window.SONG = {
    },
    {
     "label": "Gửi nhóm 1",
-    "name": "Trịnh Khánh Linh · Nguyễn Đặng Gia Linh · Nguyễn Nhật Vy",
-    "text": "Nói thật là lúc đầu học cùng lớp nhưng tụi mình chưa thân nhau lắm, mình lại ngại làm quen người mới và khá sợ phải làm nhóm với người lạ hoàn toàn, nên ba bạn đúng nghĩa là ngọn cỏ cứu mạng của mình. Cảm ơn Gia Linh với phần thuyết trình gãy gọn, bình tĩnh mà rất có cảm xúc; cảm ơn Nhật Vy luôn mang lại năng lượng cá tính, vui vẻ cho nhóm; và cảm ơn Trịnh Khánh Linh, bên ngoài trông hơi lạnh lùng vậy thôi chứ làm gì cũng siêu chỉn chu, cảm ơn bà vì đã gánh team, làm bộ boardgame với slides quá đẹp cho nhóm mình nha."
+    "name": "Trịnh Khánh Linh · Nguyễn Đặng Gia Linh · Nguyễn Nhật Vy · Trần Thanh Hoa",
+    "text": "Nói thật là lúc đầu học cùng lớp nhưng tụi mình chưa thân nhau lắm, mình lại ngại làm quen người mới và khá sợ phải làm nhóm với người lạ hoàn toàn, nên ba bạn đúng nghĩa là ngọn cỏ cứu mạng của mình. Cảm ơn Gia Linh với phần thuyết trình gãy gọn, bình tĩnh mà rất có cảm xúc; cảm ơn Nhật Vy luôn mang lại năng lượng cá tính, vui vẻ cho nhóm; và cảm ơn Trịnh Khánh Linh, bên ngoài trông hơi lạnh lùng vậy thôi chứ làm gì cũng siêu chỉn chu, cảm ơn bà vì đã gánh team, làm bộ boardgame với slides quá đẹp cho nhóm mình nha.\n\nVà cảm ơn Trần Thanh Hoa, bạn mới vào nhóm từ bài Final Pitch, một cô gái hoạt ngôn và hài hước. Rất vui vì nhóm mình có thêm Hoa."
    },
    {
     "label": "Gửi cả lớp",
